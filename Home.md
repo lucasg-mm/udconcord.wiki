@@ -1,1 +1,3 @@
-UDConcord is a concordancer for Universal Dependencies treebanks. Here we list some of its core features for interested users. 
+Welcome to the UDConcord wiki! Here we explain in greater detail how the tool works and how to do some operations with it. If you are an user who is looking for some reference in order to learn how to use the tool, you are in the right place. Please, check out the tabs on the right to see topics of interest.
+
+UDConcord is a concordancer for Universal Dependencies treebanks. It's developed by the [Interinstitutional Center for Computational Linguistics (NILC)](http://www.nilc.icmc.usp.br/nilc/index.php).

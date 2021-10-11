@@ -1,1 +1,1 @@
-Welcome to the udconcord wiki!
+UDConcord is a concordancer for Universal Dependencies treebanks. Here we list some of its core features for interested users. 
